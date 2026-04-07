@@ -1,0 +1,605 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		C79AED522E36A30C0064632A /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = C79AED512E36A30C0064632A /* FirebaseAuth */; };
+		C79AED542E36A30C0064632A /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = C79AED532E36A30C0064632A /* FirebaseCore */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C79AED342E36A0F10064632A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C79AED1E2E36A0EF0064632A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C79AED252E36A0EF0064632A;
+			remoteInfo = AuthenticatorDemo;
+		};
+		C79AED3E2E36A0F10064632A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C79AED1E2E36A0EF0064632A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C79AED252E36A0EF0064632A;
+			remoteInfo = AuthenticatorDemo;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		C79AED262E36A0EF0064632A /* AuthenticatorDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AuthenticatorDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C79AED332E36A0F10064632A /* AuthenticatorDemoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AuthenticatorDemoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C79AED3D2E36A0F10064632A /* AuthenticatorDemoUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AuthenticatorDemoUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		C79AED282E36A0EF0064632A /* AuthenticatorDemo */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = AuthenticatorDemo;
+			sourceTree = "<group>";
+		};
+		C79AED362E36A0F10064632A /* AuthenticatorDemoTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = AuthenticatorDemoTests;
+			sourceTree = "<group>";
+		};
+		C79AED402E36A0F10064632A /* AuthenticatorDemoUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = AuthenticatorDemoUITests;
+			sourceTree = "<group>";
+		};
+		C79AED552E36A37A0064632A /* Views */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Views;
+			sourceTree = "<group>";
+		};
+		C79AED5C2E36A43F0064632A /* Models */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Models;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C79AED232E36A0EF0064632A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C79AED542E36A30C0064632A /* FirebaseCore in Frameworks */,
+				C79AED522E36A30C0064632A /* FirebaseAuth in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C79AED302E36A0F10064632A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C79AED3A2E36A0F10064632A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C79AED1D2E36A0EF0064632A = {
+			isa = PBXGroup;
+			children = (
+				C79AED5C2E36A43F0064632A /* Models */,
+				C79AED552E36A37A0064632A /* Views */,
+				C79AED282E36A0EF0064632A /* AuthenticatorDemo */,
+				C79AED362E36A0F10064632A /* AuthenticatorDemoTests */,
+				C79AED402E36A0F10064632A /* AuthenticatorDemoUITests */,
+				C79AED272E36A0EF0064632A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C79AED272E36A0EF0064632A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C79AED262E36A0EF0064632A /* AuthenticatorDemo.app */,
+				C79AED332E36A0F10064632A /* AuthenticatorDemoTests.xctest */,
+				C79AED3D2E36A0F10064632A /* AuthenticatorDemoUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C79AED252E36A0EF0064632A /* AuthenticatorDemo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C79AED472E36A0F10064632A /* Build configuration list for PBXNativeTarget "AuthenticatorDemo" */;
+			buildPhases = (
+				C79AED222E36A0EF0064632A /* Sources */,
+				C79AED232E36A0EF0064632A /* Frameworks */,
+				C79AED242E36A0EF0064632A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				C79AED282E36A0EF0064632A /* AuthenticatorDemo */,
+				C79AED552E36A37A0064632A /* Views */,
+				C79AED5C2E36A43F0064632A /* Models */,
+			);
+			name = AuthenticatorDemo;
+			packageProductDependencies = (
+				C79AED512E36A30C0064632A /* FirebaseAuth */,
+				C79AED532E36A30C0064632A /* FirebaseCore */,
+			);
+			productName = AuthenticatorDemo;
+			productReference = C79AED262E36A0EF0064632A /* AuthenticatorDemo.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C79AED322E36A0F10064632A /* AuthenticatorDemoTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C79AED4A2E36A0F10064632A /* Build configuration list for PBXNativeTarget "AuthenticatorDemoTests" */;
+			buildPhases = (
+				C79AED2F2E36A0F10064632A /* Sources */,
+				C79AED302E36A0F10064632A /* Frameworks */,
+				C79AED312E36A0F10064632A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C79AED352E36A0F10064632A /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				C79AED362E36A0F10064632A /* AuthenticatorDemoTests */,
+			);
+			name = AuthenticatorDemoTests;
+			packageProductDependencies = (
+			);
+			productName = AuthenticatorDemoTests;
+			productReference = C79AED332E36A0F10064632A /* AuthenticatorDemoTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		C79AED3C2E36A0F10064632A /* AuthenticatorDemoUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C79AED4D2E36A0F10064632A /* Build configuration list for PBXNativeTarget "AuthenticatorDemoUITests" */;
+			buildPhases = (
+				C79AED392E36A0F10064632A /* Sources */,
+				C79AED3A2E36A0F10064632A /* Frameworks */,
+				C79AED3B2E36A0F10064632A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C79AED3F2E36A0F10064632A /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				C79AED402E36A0F10064632A /* AuthenticatorDemoUITests */,
+			);
+			name = AuthenticatorDemoUITests;
+			packageProductDependencies = (
+			);
+			productName = AuthenticatorDemoUITests;
+			productReference = C79AED3D2E36A0F10064632A /* AuthenticatorDemoUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C79AED1E2E36A0EF0064632A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					C79AED252E36A0EF0064632A = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					C79AED322E36A0F10064632A = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = C79AED252E36A0EF0064632A;
+					};
+					C79AED3C2E36A0F10064632A = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = C79AED252E36A0EF0064632A;
+					};
+				};
+			};
+			buildConfigurationList = C79AED212E36A0EF0064632A /* Build configuration list for PBXProject "AuthenticatorDemo" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C79AED1D2E36A0EF0064632A;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				C79AED502E36A30C0064632A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = C79AED272E36A0EF0064632A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C79AED252E36A0EF0064632A /* AuthenticatorDemo */,
+				C79AED322E36A0F10064632A /* AuthenticatorDemoTests */,
+				C79AED3C2E36A0F10064632A /* AuthenticatorDemoUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C79AED242E36A0EF0064632A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C79AED312E36A0F10064632A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C79AED3B2E36A0F10064632A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C79AED222E36A0EF0064632A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C79AED2F2E36A0F10064632A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C79AED392E36A0F10064632A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C79AED352E36A0F10064632A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C79AED252E36A0EF0064632A /* AuthenticatorDemo */;
+			targetProxy = C79AED342E36A0F10064632A /* PBXContainerItemProxy */;
+		};
+		C79AED3F2E36A0F10064632A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C79AED252E36A0EF0064632A /* AuthenticatorDemo */;
+			targetProxy = C79AED3E2E36A0F10064632A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		C79AED452E36A0F10064632A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		C79AED462E36A0F10064632A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C79AED482E36A0F10064632A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.auburn.AuthenticatorDemo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C79AED492E36A0F10064632A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.auburn.AuthenticatorDemo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C79AED4B2E36A0F10064632A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = auburn.AuthenticatorDemoTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AuthenticatorDemo.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AuthenticatorDemo";
+			};
+			name = Debug;
+		};
+		C79AED4C2E36A0F10064632A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = auburn.AuthenticatorDemoTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AuthenticatorDemo.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AuthenticatorDemo";
+			};
+			name = Release;
+		};
+		C79AED4E2E36A0F10064632A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = auburn.AuthenticatorDemoUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = AuthenticatorDemo;
+			};
+			name = Debug;
+		};
+		C79AED4F2E36A0F10064632A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = auburn.AuthenticatorDemoUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = AuthenticatorDemo;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C79AED212E36A0EF0064632A /* Build configuration list for PBXProject "AuthenticatorDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C79AED452E36A0F10064632A /* Debug */,
+				C79AED462E36A0F10064632A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C79AED472E36A0F10064632A /* Build configuration list for PBXNativeTarget "AuthenticatorDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C79AED482E36A0F10064632A /* Debug */,
+				C79AED492E36A0F10064632A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C79AED4A2E36A0F10064632A /* Build configuration list for PBXNativeTarget "AuthenticatorDemoTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C79AED4B2E36A0F10064632A /* Debug */,
+				C79AED4C2E36A0F10064632A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C79AED4D2E36A0F10064632A /* Build configuration list for PBXNativeTarget "AuthenticatorDemoUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C79AED4E2E36A0F10064632A /* Debug */,
+				C79AED4F2E36A0F10064632A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		C79AED502E36A30C0064632A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		C79AED512E36A30C0064632A /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C79AED502E36A30C0064632A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		C79AED532E36A30C0064632A /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C79AED502E36A30C0064632A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = C79AED1E2E36A0EF0064632A /* Project object */;
+}

@@ -1,0 +1,555 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		C7DFF4312E2DDA4300BCE419 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C7DFF41B2E2DDA4200BCE419 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C7DFF4222E2DDA4200BCE419;
+			remoteInfo = DuckCalendar;
+		};
+		C7DFF43B2E2DDA4300BCE419 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C7DFF41B2E2DDA4200BCE419 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C7DFF4222E2DDA4200BCE419;
+			remoteInfo = DuckCalendar;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		C7DFF4232E2DDA4200BCE419 /* DuckCalendar.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DuckCalendar.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C7DFF4302E2DDA4300BCE419 /* DuckCalendarTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DuckCalendarTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C7DFF43A2E2DDA4300BCE419 /* DuckCalendarUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DuckCalendarUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		C7DFF4252E2DDA4200BCE419 /* DuckCalendar */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DuckCalendar;
+			sourceTree = "<group>";
+		};
+		C7DFF4332E2DDA4300BCE419 /* DuckCalendarTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DuckCalendarTests;
+			sourceTree = "<group>";
+		};
+		C7DFF43D2E2DDA4300BCE419 /* DuckCalendarUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DuckCalendarUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C7DFF4202E2DDA4200BCE419 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C7DFF42D2E2DDA4300BCE419 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C7DFF4372E2DDA4300BCE419 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C7DFF41A2E2DDA4200BCE419 = {
+			isa = PBXGroup;
+			children = (
+				C7DFF4252E2DDA4200BCE419 /* DuckCalendar */,
+				C7DFF4332E2DDA4300BCE419 /* DuckCalendarTests */,
+				C7DFF43D2E2DDA4300BCE419 /* DuckCalendarUITests */,
+				C7DFF4242E2DDA4200BCE419 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C7DFF4242E2DDA4200BCE419 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C7DFF4232E2DDA4200BCE419 /* DuckCalendar.app */,
+				C7DFF4302E2DDA4300BCE419 /* DuckCalendarTests.xctest */,
+				C7DFF43A2E2DDA4300BCE419 /* DuckCalendarUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C7DFF4222E2DDA4200BCE419 /* DuckCalendar */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C7DFF4442E2DDA4300BCE419 /* Build configuration list for PBXNativeTarget "DuckCalendar" */;
+			buildPhases = (
+				C7DFF41F2E2DDA4200BCE419 /* Sources */,
+				C7DFF4202E2DDA4200BCE419 /* Frameworks */,
+				C7DFF4212E2DDA4200BCE419 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				C7DFF4252E2DDA4200BCE419 /* DuckCalendar */,
+			);
+			name = DuckCalendar;
+			packageProductDependencies = (
+			);
+			productName = DuckCalendar;
+			productReference = C7DFF4232E2DDA4200BCE419 /* DuckCalendar.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C7DFF42F2E2DDA4300BCE419 /* DuckCalendarTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C7DFF4472E2DDA4300BCE419 /* Build configuration list for PBXNativeTarget "DuckCalendarTests" */;
+			buildPhases = (
+				C7DFF42C2E2DDA4300BCE419 /* Sources */,
+				C7DFF42D2E2DDA4300BCE419 /* Frameworks */,
+				C7DFF42E2E2DDA4300BCE419 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C7DFF4322E2DDA4300BCE419 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				C7DFF4332E2DDA4300BCE419 /* DuckCalendarTests */,
+			);
+			name = DuckCalendarTests;
+			packageProductDependencies = (
+			);
+			productName = DuckCalendarTests;
+			productReference = C7DFF4302E2DDA4300BCE419 /* DuckCalendarTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		C7DFF4392E2DDA4300BCE419 /* DuckCalendarUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C7DFF44A2E2DDA4300BCE419 /* Build configuration list for PBXNativeTarget "DuckCalendarUITests" */;
+			buildPhases = (
+				C7DFF4362E2DDA4300BCE419 /* Sources */,
+				C7DFF4372E2DDA4300BCE419 /* Frameworks */,
+				C7DFF4382E2DDA4300BCE419 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C7DFF43C2E2DDA4300BCE419 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				C7DFF43D2E2DDA4300BCE419 /* DuckCalendarUITests */,
+			);
+			name = DuckCalendarUITests;
+			packageProductDependencies = (
+			);
+			productName = DuckCalendarUITests;
+			productReference = C7DFF43A2E2DDA4300BCE419 /* DuckCalendarUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C7DFF41B2E2DDA4200BCE419 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					C7DFF4222E2DDA4200BCE419 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					C7DFF42F2E2DDA4300BCE419 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = C7DFF4222E2DDA4200BCE419;
+					};
+					C7DFF4392E2DDA4300BCE419 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = C7DFF4222E2DDA4200BCE419;
+					};
+				};
+			};
+			buildConfigurationList = C7DFF41E2E2DDA4200BCE419 /* Build configuration list for PBXProject "DuckCalendar" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C7DFF41A2E2DDA4200BCE419;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = C7DFF4242E2DDA4200BCE419 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C7DFF4222E2DDA4200BCE419 /* DuckCalendar */,
+				C7DFF42F2E2DDA4300BCE419 /* DuckCalendarTests */,
+				C7DFF4392E2DDA4300BCE419 /* DuckCalendarUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C7DFF4212E2DDA4200BCE419 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C7DFF42E2E2DDA4300BCE419 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C7DFF4382E2DDA4300BCE419 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C7DFF41F2E2DDA4200BCE419 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C7DFF42C2E2DDA4300BCE419 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C7DFF4362E2DDA4300BCE419 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C7DFF4322E2DDA4300BCE419 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C7DFF4222E2DDA4200BCE419 /* DuckCalendar */;
+			targetProxy = C7DFF4312E2DDA4300BCE419 /* PBXContainerItemProxy */;
+		};
+		C7DFF43C2E2DDA4300BCE419 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C7DFF4222E2DDA4200BCE419 /* DuckCalendar */;
+			targetProxy = C7DFF43B2E2DDA4300BCE419 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		C7DFF4422E2DDA4300BCE419 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		C7DFF4432E2DDA4300BCE419 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C7DFF4452E2DDA4300BCE419 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = auburn.DuckCalendar;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C7DFF4462E2DDA4300BCE419 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = auburn.DuckCalendar;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C7DFF4482E2DDA4300BCE419 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = auburn.DuckCalendarTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DuckCalendar.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/DuckCalendar";
+			};
+			name = Debug;
+		};
+		C7DFF4492E2DDA4300BCE419 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = auburn.DuckCalendarTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DuckCalendar.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/DuckCalendar";
+			};
+			name = Release;
+		};
+		C7DFF44B2E2DDA4300BCE419 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = auburn.DuckCalendarUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = DuckCalendar;
+			};
+			name = Debug;
+		};
+		C7DFF44C2E2DDA4300BCE419 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = auburn.DuckCalendarUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = DuckCalendar;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C7DFF41E2E2DDA4200BCE419 /* Build configuration list for PBXProject "DuckCalendar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C7DFF4422E2DDA4300BCE419 /* Debug */,
+				C7DFF4432E2DDA4300BCE419 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C7DFF4442E2DDA4300BCE419 /* Build configuration list for PBXNativeTarget "DuckCalendar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C7DFF4452E2DDA4300BCE419 /* Debug */,
+				C7DFF4462E2DDA4300BCE419 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C7DFF4472E2DDA4300BCE419 /* Build configuration list for PBXNativeTarget "DuckCalendarTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C7DFF4482E2DDA4300BCE419 /* Debug */,
+				C7DFF4492E2DDA4300BCE419 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C7DFF44A2E2DDA4300BCE419 /* Build configuration list for PBXNativeTarget "DuckCalendarUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C7DFF44B2E2DDA4300BCE419 /* Debug */,
+				C7DFF44C2E2DDA4300BCE419 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C7DFF41B2E2DDA4200BCE419 /* Project object */;
+}
